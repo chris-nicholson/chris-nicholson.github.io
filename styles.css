@@ -595,3 +595,102 @@ ul  { list-style: none; }
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================================
+   POST PAGE
+   ========================================================= */
+.post-page {
+  padding-top: calc(var(--nav-h) + var(--s7));
+  padding-bottom: var(--s7);
+}
+
+.post-page__header {
+  max-width: 680px;
+  margin-bottom: var(--s6);
+}
+
+.post-page__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: var(--s5);
+  transition: color var(--dur) var(--ease);
+}
+.post-page__back:hover { color: var(--text); }
+
+.post-page__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin-bottom: var(--s3);
+}
+.post-page__meta time {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  font-style: italic;
+}
+
+.post-page__title {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin-bottom: var(--s3);
+}
+
+.post-page__lede {
+  font-size: 1.15rem;
+  font-weight: 300;
+  color: var(--text-muted);
+  line-height: 1.6;
+  padding-bottom: var(--s5);
+  border-bottom: 1px solid var(--border);
+}
+
+.post-page__body {
+  max-width: 680px;
+}
+.post-page__body p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.85;
+  margin-bottom: var(--s4);
+}
+.post-page__body p strong { color: var(--text); }
+.post-page__body p em { font-style: italic; }
+.post-page__body p code {
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 6px;
+  color: var(--text);
+}
+.post-page__body h2 {
+  font-size: 1.3rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-top: var(--s6);
+  margin-bottom: var(--s2);
+}
+.post-page__body blockquote {
+  border-left: 3px solid var(--text);
+  padding-left: var(--s3);
+  margin-block: var(--s5);
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.footer-link {
+  color: var(--text-light);
+  transition: color var(--dur) var(--ease);
+}
+.footer-link:hover { color: var(--text); }

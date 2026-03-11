@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Less, but better — Chris Nicholson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <ul class="nav__links">
+        <li><a href="../#home"    class="nav__link">Home</a></li>
+        <li><a href="../#about"   class="nav__link">About</a></li>
+        <li><a href="../#writing" class="nav__link">Writing</a></li>
+        <li><a href="../#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-page">
+      <div class="container">
+
+        <header class="post-page__header">
+          <a href="../#writing" class="post-page__back">← Back to writing</a>
+          <div class="post-page__meta">
+            <time>December 2025</time>
+            <span class="post__tag">Design</span>
+          </div>
+          <h1 class="post-page__title">Less, but better — a design principle to live by</h1>
+          <p class="post-page__lede">Dieter Rams' fifth principle and why it matters more now than it ever did.</p>
+        </header>
+
+        <div class="post-page__body">
+          <p>In 1976, Dieter Rams began distilling his design philosophy into a set of principles. He eventually landed on ten. The fifth reads: <em>Good design is as little design as possible.</em> It sounds like a riddle. It took me years to understand it isn't one.</p>
+
+          <p>Rams was designing physical objects — radios, shelving systems, coffee makers for Braun. But the principle lands harder in the context of digital products, where the cost of adding something is nearly zero and restraint has to be an active, deliberate choice. On the factory floor, every additional component costs money. On a screen, every additional feature costs only someone's time to build it. And so we build, and build, and build.</p>
+
+          <h2>Adding is easy. Removing is design.</h2>
+
+          <p>The hardest part of this principle is that it runs against almost every organisational incentive. Product roadmaps fill up. Quarterly goals require shipping. Features are visible, deletions are invisible. Nobody gets a promotion for the thing they decided not to build.</p>
+
+          <p><strong>But addition without subtraction is just accumulation.</strong> Products age into complexity. Every feature added without a corresponding question — <em>what does this replace, or what do we remove to make room for it?</em> — is a small debt against the user's attention and your own codebase's coherence.</p>
+
+          <p>The discipline is asking, for every element: does this earn its place? Not "is this useful to someone?" Almost anything is useful to someone. The question is whether it's necessary — whether the product is meaningfully worse without it.</p>
+
+          <h2>Minimalism is not the point</h2>
+
+          <p>It's worth separating "less, but better" from minimalism as an aesthetic. Minimalism is a style. You can make a cluttered, overwhelming product in an all-white color scheme with plenty of whitespace. And you can make a dense, information-rich product that respects this principle completely, because every piece of that density serves a clear purpose.</p>
+
+          <p>Rams wasn't arguing for sparse interfaces. He was arguing for purposeful ones. The distinction matters because it shifts the question from "does this look minimal?" to "does every part of this contribute to the whole?"</p>
+
+          <h2>Why it matters more now</h2>
+
+          <p>In 1976, the constraints were physical. You couldn't fit an extra button on the device without a real cost. That constraint enforced the principle. Today, there are no such constraints, and the result is products that do everything and feel like nothing. Notification systems designed to be impossible to ignore. Dashboards that display every metric because storage is cheap. Onboarding flows that explain features the user will never use.</p>
+
+          <p>The principle has to be chosen now. It can't be forced by circumstance. And that's what makes it genuinely difficult — and genuinely valuable — to practice.</p>
+
+          <blockquote>"Less, but better" is not a style. It's a standard of honesty about what your product actually needs to be.</blockquote>
+
+          <p>When in doubt, leave it out. That's not a shortcut. That's the work.</p>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Chris Nicholson. <a href="../#writing" class="footer-link">← All writing</a></p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

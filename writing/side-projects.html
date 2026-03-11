@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How I think about side projects — Chris Nicholson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <ul class="nav__links">
+        <li><a href="../#home"    class="nav__link">Home</a></li>
+        <li><a href="../#about"   class="nav__link">About</a></li>
+        <li><a href="../#writing" class="nav__link">Writing</a></li>
+        <li><a href="../#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-page">
+      <div class="container">
+
+        <header class="post-page__header">
+          <a href="../#writing" class="post-page__back">← Back to writing</a>
+          <div class="post-page__meta">
+            <time>February 2026</time>
+            <span class="post__tag">Process</span>
+          </div>
+          <h1 class="post-page__title">How I think about side projects</h1>
+          <p class="post-page__lede">A framework for deciding which ideas deserve your nights and weekends — and which ones you should let go.</p>
+        </header>
+
+        <div class="post-page__body">
+          <p>Everyone I know has a graveyard. A folder, a Notion database, a notes app full of half-started things — apps that got to a prototype, tools that got to a repo, essays that got to an outline. The graveyard is not a sign of failure. It's a sign that you have more ideas than time, which is a fine problem to have.</p>
+
+          <p>But I used to feel guilty about it. I'd start something, lose momentum, and tell myself I just needed more discipline. It took a while to realize the problem wasn't discipline. It was selection. I was starting the wrong projects.</p>
+
+          <h2>Four questions before I start</h2>
+
+          <p>Now, before I commit time to something, I run it through four questions. Not as a formal checklist — more as a gut check I've internalized over years of misspent weekends.</p>
+
+          <p><strong>Will this teach me something I actually want to know?</strong> The best side projects are ones where the process is the point. If I'm building a tool to learn a new technology, the project succeeds the moment I understand the thing, even if the tool never ships. If the only value is in the outcome, I'll lose motivation the moment the outcome feels uncertain.</p>
+
+          <p><strong>Am I building this for myself?</strong> The projects I've finished and used are the ones that solved a real problem I had. Not a problem I imagined someone else having. Not a gap in the market I identified. A thing I actually needed and couldn't find. When you are your own user, feedback is instantaneous and honest.</p>
+
+          <p><strong>Can I have something working in a weekend?</strong> This is less about speed and more about scope. A side project with a two-week minimum viable version will probably die in week one when real life interrupts. If I can get to something real — ugly, incomplete, but functional — in a day or two, the project has a heartbeat. It's much easier to keep something alive than to restart it from zero.</p>
+
+          <p><strong>Would I come back to this after six months away?</strong> I call this the zombie test. If the project died tomorrow and I found it again in half a year, would I resuscitate it? The ones worth starting are the ones I'd be annoyed to have abandoned.</p>
+
+          <h2>Not everything needs to ship</h2>
+
+          <p>The bigger shift in how I think about this stuff is accepting that side projects have different success conditions. Some are experiments — you build them to learn something, you learn it, you're done. Some are creative work — you build them because the building is satisfying, like sketching. Some are products — and those are the ones that need to meet users and survive contact with the world.</p>
+
+          <p>Treating an experiment like a product is exhausting and usually ends in the graveyard. <strong>The goal isn't to finish everything. It's to be honest about what kind of thing you're starting</strong>, so you can define what done actually looks like before you begin.</p>
+
+          <p>My graveyard is still full. But these days, most of what's in it earned its place there.</p>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Chris Nicholson. <a href="../#writing" class="footer-link">← All writing</a></p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

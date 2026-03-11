@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writing as a thinking tool — Chris Nicholson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <ul class="nav__links">
+        <li><a href="../#home"    class="nav__link">Home</a></li>
+        <li><a href="../#about"   class="nav__link">About</a></li>
+        <li><a href="../#writing" class="nav__link">Writing</a></li>
+        <li><a href="../#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-page">
+      <div class="container">
+
+        <header class="post-page__header">
+          <a href="../#writing" class="post-page__back">← Back to writing</a>
+          <div class="post-page__meta">
+            <time>November 2025</time>
+            <span class="post__tag">Writing</span>
+          </div>
+          <h1 class="post-page__title">Writing as a thinking tool</h1>
+          <p class="post-page__lede">You don't write to communicate what you think — you write to figure out what you think.</p>
+        </header>
+
+        <div class="post-page__body">
+          <p>Most people approach writing as a transmission problem. You have a thought. You put it into words. The words carry it to someone else. On this model, the thinking happens first and the writing is just packaging.</p>
+
+          <p>I think that model is mostly wrong, and believing it has stopped a lot of people from writing who should be writing.</p>
+
+          <h2>The blank page as a mirror</h2>
+
+          <p>There's a particular kind of discomfort that comes from sitting down to write about something you thought you understood. You had the idea clearly in your head — it felt coherent, maybe even elegant. Then you try to write it down and the sentence doesn't close. You rewrite the opening three times. You realize midway through a paragraph that the thing you're arguing in the second half contradicts the first.</p>
+
+          <p>That discomfort is useful. It's the gap between thinking you understand something and actually understanding it. The blank page reveals the gap. <strong>You can hold a half-formed idea in your head indefinitely, but you cannot write one down.</strong> The act of writing forces the kind of specificity that thinking alone rarely demands.</p>
+
+          <h2>Writing to an audience</h2>
+
+          <p>One of the more reliable tricks I've found is to write as if explaining to a specific person — someone smart, but not immersed in the thing I'm working through. This isn't really about them. I might never show it to anyone. But the imagined reader creates a useful constraint: I have to be clear enough for someone who doesn't share my context.</p>
+
+          <p>Vague thinking survives inside your own head because your brain generously fills in the gaps. It doesn't survive contact with an audience, even a hypothetical one. The moment you try to explain something to someone who doesn't already know it, the parts you hadn't actually worked out become obvious.</p>
+
+          <h2>Notes that aren't for future reference</h2>
+
+          <p>For a long time I took notes as a reference system — things I might need later, ideas I wanted to be able to find again. I still do some of that. But the more useful habit I've developed is writing notes I'll probably never read again, because the value is in writing them, not having written them.</p>
+
+          <p>Working through a design decision in a text file. Writing out why I'm stuck on something. Putting a half-formed argument into sentences just to see whether it holds. None of this is meant to be filed and retrieved. It's thinking out loud, except out loud means on the page.</p>
+
+          <h2>When you're stuck, write</h2>
+
+          <p>The most practical version of all this: when you're blocked on a problem, write about it. Not write <em>at</em> it, trying to solve it directly, but write <em>about</em> it — what you know, what you don't know, what you've tried, what you're unsure of. Describe the problem as if explaining it to someone who has never heard of it.</p>
+
+          <p>I've lost count of how many times I've gotten most of the way through that description and found the answer. Not because writing is magic, but because the problem was never as hard as the unexamined version of it felt. Writing made me examine it.</p>
+
+          <blockquote>The ideas that feel clearest in your head are often the ones that haven't been tested yet. Writing is how you test them.</blockquote>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Chris Nicholson. <a href="../#writing" class="footer-link">← All writing</a></p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naming things is a design problem — Chris Nicholson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <ul class="nav__links">
+        <li><a href="../#home"    class="nav__link">Home</a></li>
+        <li><a href="../#about"   class="nav__link">About</a></li>
+        <li><a href="../#writing" class="nav__link">Writing</a></li>
+        <li><a href="../#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-page">
+      <div class="container">
+
+        <header class="post-page__header">
+          <a href="../#writing" class="post-page__back">← Back to writing</a>
+          <div class="post-page__meta">
+            <time>January 2026</time>
+            <span class="post__tag">Development</span>
+          </div>
+          <h1 class="post-page__title">Naming things is a design problem</h1>
+          <p class="post-page__lede">Variables, functions, components — the words you choose shape how your team thinks about the system you're building.</p>
+        </header>
+
+        <div class="post-page__body">
+          <p>There's a joke in software that's been repeated so many times it's become background noise: "There are only two hard things in Computer Science: cache invalidation and naming things." People laugh, nod, and move on. I think we move on too quickly.</p>
+
+          <p>Naming isn't a mechanical task you do after the real thinking is finished. It <em>is</em> the thinking. The names you choose for things are a direct record of how well you understand them — and they become the lens through which everyone who follows you will understand them too.</p>
+
+          <h2>Names are interfaces</h2>
+
+          <p>A good name is one you don't have to look up. You read it, and you know what it does, what it contains, what it expects. A bad name forces you to open the implementation every time. <strong>When you have to read the source to understand the name, the name has failed.</strong></p>
+
+          <p>Think about a component called <code>UserCard</code>. It suggests something compact, displayable, about a person — probably their name, avatar, maybe a role. Now imagine the same component called <code>PersonPreview</code>. That suggests something slightly more contextual, maybe a hover state or a popover. <code>ProfileTile</code> suggests a grid, a mosaic of people. Same component, potentially, but three completely different mental models implied by three different names.</p>
+
+          <p>The name you choose doesn't just describe the thing. It shapes every decision made around it.</p>
+
+          <h2>Design tokens are the clearest example</h2>
+
+          <p>Nowhere is this more visible than in design token naming. <code>color-blue-500</code> tells you the value. <code>color-primary</code> tells you the role. <code>color-action</code> tells you the intent. Each name implies a different contract with the people using it.</p>
+
+          <p>A token called <code>color-blue-500</code> can be changed to purple without anyone noticing a conceptual problem. A token called <code>color-primary</code> carries an implicit promise: this is the main brand expression. Change it and you've made a statement. A token called <code>color-action</code> is scoped even further — it only makes sense on interactive elements. The name is documentation that enforces itself.</p>
+
+          <h2>Naming as a forcing function</h2>
+
+          <p>The most useful thing I've learned about naming is that difficulty naming something is information. If you're struggling to find a name that clearly describes what something does, it's often because the thing itself is unclear. It's doing too much, or too little, or it's a boundary case that hasn't been resolved.</p>
+
+          <p>Before reaching for a vague name like <code>Manager</code>, <code>Helper</code>, or <code>Utils</code> — the graveyard of things that didn't know what they were — it's worth asking: what is this actually for? Who calls it, and why? If the answer is "lots of different things for lots of different reasons," that's a design problem, and the naming difficulty is just a symptom.</p>
+
+          <p>Good names don't just communicate what something is. They constrain what it can become. A well-named thing resists feature creep because adding the wrong thing would make the name feel wrong. <strong>That friction is a feature.</strong></p>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Chris Nicholson. <a href="../#writing" class="footer-link">← All writing</a></p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

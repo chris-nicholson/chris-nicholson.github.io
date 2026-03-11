@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The case for boring design — Chris Nicholson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <ul class="nav__links">
+        <li><a href="../#home"    class="nav__link">Home</a></li>
+        <li><a href="../#about"   class="nav__link">About</a></li>
+        <li><a href="../#writing" class="nav__link">Writing</a></li>
+        <li><a href="../#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-page">
+      <div class="container">
+
+        <header class="post-page__header">
+          <a href="../#writing" class="post-page__back">← Back to writing</a>
+          <div class="post-page__meta">
+            <time>March 2026</time>
+            <span class="post__tag">Design</span>
+          </div>
+          <h1 class="post-page__title">The case for boring design</h1>
+          <p class="post-page__lede">Why restraint is the most radical thing you can do in an industry obsessed with novelty.</p>
+        </header>
+
+        <div class="post-page__body">
+          <p>Every design conference celebrates the new. The novel interaction, the unexpected animation, the interface that makes you say <em>I've never seen that before.</em> Novelty gets applause. Restraint gets nothing, because restraint is invisible.</p>
+
+          <p>But here is the thing I keep coming back to: the best design decisions I've ever made were boring ones. Choosing the established pattern over the clever one. Using the familiar component instead of inventing a new paradigm. Resisting the urge to be interesting.</p>
+
+          <h2>Convention is a gift</h2>
+
+          <p>When a user opens your product for the first time, they arrive with a lifetime of accumulated knowledge. They know that blue underlined text is a link. They know that a hamburger icon hides a menu. They know that clicking a logo takes them home. These conventions exist because millions of designers and developers, over decades, converged on solutions that work.</p>
+
+          <p>When you deviate from convention, you spend that accumulated goodwill. Your user now has to learn something new — not because learning it will make their life better, but because you found the standard solution uninteresting. That is a tax you are charging for your own benefit, not theirs.</p>
+
+          <h2>Novelty has a cost</h2>
+
+          <p><strong>Every departure from convention is a small act of selfishness.</strong> The swipe gesture that nobody expects. The menu that opens from the bottom because it feels fresh. The onboarding flow that subverts expectations in a way that leaves new users stranded. These decisions announce that the designer's desire to be interesting outweighed the user's need to understand.</p>
+
+          <p>This isn't an argument against ever trying something new. It's an argument for honesty about why you're doing it. Are you innovating because the existing pattern genuinely fails the user? Or are you innovating because you're bored?</p>
+
+          <h2>Boring is hard</h2>
+
+          <p>There is a skill to boring design, and it is underrated. It requires deep familiarity with what exists, so you can choose the right convention rather than the first one you think of. It requires confidence — the willingness to ship something that won't get a reaction, because you know it doesn't need one. And it requires a kind of ego suppression that isn't natural to creative people.</p>
+
+          <p>The goal of design is not to be noticed. The goal is to get out of the way so the person using your product can do what they came to do. When design calls attention to itself, it has already failed in some small way.</p>
+
+          <h2>Radical restraint</h2>
+
+          <p>In an industry that rewards novelty — in portfolios, in press coverage, in conference talks — choosing the boring solution is genuinely countercultural. It's a statement that you care more about the person using your product than about the person reviewing your portfolio.</p>
+
+          <p>That, I think, is the most radical thing a designer can do right now. Not the next gesture interface. Not the AI-powered something. Just: making something that works so well, nobody notices you made it at all.</p>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Chris Nicholson. <a href="../#writing" class="footer-link">← All writing</a></p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
